@@ -1,0 +1,23 @@
+# Gradle & builds
+.gradle/
+build/
+**/build/
+.kotlin/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Android / outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+local.properties
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db
